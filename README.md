@@ -21,7 +21,7 @@ I build full-stack web applications, REST APIs and Android apps using **C#, ASP.
 
 ## Selected work
 
-Five projects across web, mobile, desktop and backend development. Each repository includes its own setup instructions and technical details.
+Six projects across web, mobile, desktop, IoT and backend development. Each repository includes its own setup instructions and technical details.
 
 <table>
 <tr>
@@ -86,6 +86,18 @@ Five projects across web, mobile, desktop and backend development. Each reposito
   <p><a href="https://github.com/rkawulesar/cybersecurity-awareness-chatbot">View repository ↗</a></p>
 </td>
 </tr>
+<tr>
+<td align="center">
+  <a href="https://github.com/rkawulesar/Smart-X"><img src="assets/smart-x-logo.svg" alt="Smart-X IoT Gateway app icon with connected sensor nodes" width="180" /></a>
+</td>
+<td>
+  <sub>06 / IOT &amp; NETWORK ROUTING</sub>
+  <h3><a href="https://github.com/rkawulesar/Smart-X">Smart-X IoT Gateway</a></h3>
+  <p>A simulated IoT monitoring platform for environmental sensors, power meters and smart actuators, with live telemetry, command controls and interactive network topology.</p>
+  <p><sub>C# · .NET 10 · ASP.NET Core MVC / Web API · JavaScript · SVG</sub></p>
+  <p><a href="https://github.com/rkawulesar/Smart-X">View repository ↗</a> &nbsp; · &nbsp; <a href="https://youtu.be/GFJRRhSCHXw">Watch demo</a></p>
+</td>
+</tr>
 </table>
 
 <details>
@@ -97,6 +109,8 @@ Five projects across web, mobile, desktop and backend development. Each reposito
 - **GLMS:** JWT authentication, currency conversion and automated tests, with Repository, Factory, Strategy and Observer patterns.
 
 - **Cybersecurity Awareness Chatbot:** Keyword-based topic responses, follow-up tips, in-memory task management, quiz feedback and a session activity log.
+
+- **Smart-X:** Priority-based telemetry processing, command undo, AVL history queries, BFS routing, Prim minimum spanning trees and AES-encrypted sensor attachments.
 
 These academic projects include individual and group work. The group repositories credit the full teams and their contributions.
 
@@ -111,7 +125,8 @@ These academic projects include individual and group work. The group repositorie
 | **Desktop** | WPF · XAML · .NET |
 | **Data** | SQL Server · Entity Framework Core · MongoDB · Room |
 | **Quality & delivery** | xUnit · NUnit · Vitest · Android JVM tests · GitHub Actions · Docker · Azure |
-| **Application security** | JWT authentication · Role-based access control · MFA |
+| **Application security** | JWT authentication · Role-based access control · MFA · AES encryption |
+| **Data structures & algorithms** | Queues · Priority queues · Stacks · AVL trees · Graphs · BFS · Prim's algorithm |
 
 ## Contributions
 
